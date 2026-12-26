@@ -2,26 +2,29 @@
 <urlset xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1" xsi:schemaLocation="http://www.sitemaps.org/schemas/sitemap/0.9 http://www.sitemaps.org/schemas/sitemap/0.9/sitemap.xsd http://www.google.com/schemas/sitemap-image/1.1 http://www.google.com/schemas/sitemap-image/1.1/sitemap-image.xsd" xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 	<url>
 		<loc>https://chriistiantrsss.github.io/motorclassic/blog/</loc>
-		<lastmod>2026-12-16T18:25:22+00:00</lastmod>
+		<lastmod>2026-12-21T18:22:54+00:00</lastmod>
 	</url>
 	<url>
-		<loc>https://chriistiantrsss.github.io/motorclassic/cuidar-cotxe-classic-hivern/</loc>
-		<lastmod>2026-12-16T18:23:12+00:00</lastmod>
+		<loc>https://chriistiantrsss.github.io/motorclassic/porsche-911-gt3-rs/</loc>
+		<lastmod>2026-12-21T18:22:54+00:00</lastmod>
 		<image:image>
-			<image:loc>https://chriistiantrsss.github.io/motorclassic/wp-content/uploads/2026/12/camioneta-rovellada.jpg</image:loc>
+			<image:loc>https://chriistiantrsss.github.io/motorclassic/wp-content/uploads/2026/12/porsche-911-gt3-rs.jpg</image:loc>
 		</image:image>
 		<image:image>
-			<image:loc>https://chriistiantrsss.github.io/motorclassic/wp-content/uploads/2026/12/camioneta-rovellada.jpg</image:loc>
+			<image:loc>https://chriistiantrsss.github.io/motorclassic/wp-content/uploads/2026/12/porsche-911-gt3-rs.jpg</image:loc>
 		</image:image>
 	</url>
 	<url>
-		<loc>https://chriistiantrsss.github.io/motorclassic/volkswagen-t2/</loc>
-		<lastmod>2026-12-16T18:25:22+00:00</lastmod>
+		<loc>https://chriistiantrsss.github.io/motorclassic/ferrari-296-gtb-vs-lamborghini-huracan-sto/</loc>
+		<lastmod>2026-12-21T18:22:54+00:00</lastmod>
 		<image:image>
-			<image:loc>https://chriistiantrsss.github.io/motorclassic/wp-content/uploads/2026/12/furgoneta-vw.jpg</image:loc>
+			<image:loc>https://chriistiantrsss.github.io/motorclassic/wp-content/uploads/2026/12/ferrari-296-gtb-groc.jpg</image:loc>
 		</image:image>
 		<image:image>
-			<image:loc>https://chriistiantrsss.github.io/motorclassic/wp-content/uploads/2026/12/furgoneta-vw.jpg</image:loc>
+			<image:loc>https://chriistiantrsss.github.io/motorclassic/wp-content/uploads/2026/12/ferrari-296-gtb-groc.jpg</image:loc>
+		</image:image>
+		<image:image>
+			<image:loc>https://chriistiantrsss.github.io/motorclassic/wp-content/uploads/2026/12/lamborghini-huracan-sto-blau.jpg</image:loc>
 		</image:image>
 	</url>
 </urlset>
